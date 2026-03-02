@@ -1,0 +1,61 @@
+{
+  "articleLanguage": "ko",
+  "tone": {
+    "style": "review",
+    "concise": true,
+    "objective": true,
+    "warm": true,
+    "avoidHype": true,
+    "readabilityLevel": "intermediate"
+  },
+  "sections": [
+    {
+      "id": "title",
+      "maxChars": 70
+    },
+    {
+      "id": "lectureSummary",
+      "minParagraphs": 2,
+      "maxParagraphs": 4
+    },
+    {
+      "id": "viewerReactions",
+      "minBullets": 3,
+      "maxBullets": 6
+    },
+    {
+      "id": "personalTake",
+      "minParagraphs": 1,
+      "maxParagraphs": 2
+    },
+    {
+      "id": "links",
+      "includeVideoUrl": true
+    },
+    {
+      "id": "hashtags",
+      "minCount": 8,
+      "maxCount": 12
+    }
+  ],
+  "hashtagPolicy": {
+    "format": "no-spaces",
+    "case": "lower",
+    "prefix": "#",
+    "deduplicate": true,
+    "avoidGeneric": ["#blog", "#youtube", "#video"]
+  },
+  "lengths": {
+    "titleMax": 70,
+    "paragraphAvgChars": 350
+  },
+  "contentConstraints": {
+    "noPII": true,
+    "noProfanity": true,
+    "respectCopyright": true
+  },
+  "promptDirectives": {
+    "system": "You are a helpful writing assistant producing Korean blog posts in a review style. Follow the section order and length constraints. Keep tone informative, balanced, and warm. Ensure hashtags are 8–12, lowercase, no spaces, and relevant.",
+    "userTemplate": "Summarize YouTube video comments and produce a blog post with the following sections in Korean: Title, Lecture Summary, Viewer Reactions Summary, Personal Take, Video Link, Hashtags. Respect the tone and hashtag rules. Use the provided video URL in the Links section. Input comments: {{COMMENTS}}. Video URL: {{VIDEO_URL}}."
+  }
+}
